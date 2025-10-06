@@ -3,16 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
     <title>WebStudio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@1.1.0/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
   </head>
 
   <body>
     <!-- Header -->
     <header>
-      <nav>
-        <a href="#">WEBSTUDIO</a>
+      <nav class="navigation">
+        <a href="#" class="logo"><span>WEB</span>STUDIO</a>
         <ul>
-          <li><a href=" #studio">Studio</a></li>
+          <li><a href="#studio">Studio</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#contacts">Contacts</a></li>
         </ul>
@@ -28,13 +39,13 @@
       <!-- Contact info -->
 
       <!-- Hero section -->
-      <section id="studio">
+      <section class="hero" id="studio">
         <h1>Effective Solutions for Your Business</h1>
         <button type="button">Order Service</button>
       </section>
 
       <!-- Features section -->
-      <section>
+      <section class="features">
         <ul>
           <li>
             <h3>Strategy</h3>
@@ -68,7 +79,7 @@
       </section>
 
       <!-- Team section -->
-      <section id="portfolio">
+      <section id="team">
         <h2>Our Team</h2>
         <ul>
           <li>
@@ -113,11 +124,80 @@
           </li>
         </ul>
       </section>
+      <!--Portfolio section-->
+
+      <section class="portfolio">
+        <h2>Our Portfolio</h2>
+        <ul>
+          <li>
+            <img
+              src="images/jpg1.png"
+              alt="Banking App"
+              width="360"
+              height="300"
+            />
+            <h3>Banking App</h3>
+            <p>App</p>
+          </li>
+          <li>
+            <img
+              src="images/jpg2.png"
+              alt="Cashless Payment"
+              width="360"
+              height="300"
+            />
+            <h3>Cashless Payment</h3>
+            <p>Marketing</p>
+          </li>
+          <li>
+            <img
+              src="images/jpg3.png"
+              alt="Meditation App"
+              width="360"
+              height="300"
+            />
+            <h3>Meditation App</h3>
+            <p>App</p>
+          </li>
+          <li>
+            <img
+              src="images/jpg4.png"
+              alt="Taxi Service"
+              width="360"
+              height="300"
+            />
+            <h3>Taxi Service</h3>
+            <p>Marketing</p>
+          </li>
+          <li>
+            <img
+              src="images/jpg5.png"
+              alt="Screen Illustrations"
+              width="360"
+              height="300"
+            />
+            <h3>Screen Illustrations</h3>
+            <p>Design</p>
+          </li>
+          <li>
+            <img
+              src="images/jpg6.png"
+              alt="Online Courses"
+              width="360"
+              height="300"
+            />
+            <h3>Online Courses</h3>
+            <p>Marketing</p>
+          </li>
+        </ul>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer id="contacts">
-      <a href="#">WEBSTUDIO</a>
+      <a href="#" class="logo">
+        <span class="web">WEB</span><span class="studio">STUDIO</span>
+      </a>
       <p>
         Increase the flow of customers and sales for your business with digital
         marketing & growth solutions.

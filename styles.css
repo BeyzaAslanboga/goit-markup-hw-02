@@ -1,0 +1,83 @@
+:root {
+  text-indent: 14px;
+}
+body {
+  font-family: "Roboto", inherit sans-serif;
+  font-size: 16px;
+  line-height: 21px;
+  color: #2e2f42;
+  letter-spacing: 0.03em;
+}
+.logo {
+  font-family: "Releway", sans serif;
+  width: 44px;
+  height: 21px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #2e2f42;
+}
+.logo span {
+  text-indent: 24px;
+  color: #4d5ae5;
+}
+header a {
+  color: #2e2f42;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0.02em;
+}
+address {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #434455;
+}
+section.hero {
+  color: white;
+  background-color: #2e2f42;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 60px;
+}
+.hero button {
+  background-color: #4d5ae5;
+  color: white;
+  font-weight: 700;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+.hero button:hover {
+  background-color: #404bbf;
+}
+button {
+  background-color: #4d5ae5;
+}
+section.features {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  color: #2e2f42;
+  text-indent: 24px;
+}
+section.team {
+  font-weight: 1.128;
+  border: 1px solid #e7e9fc;
+}
+footer {
+  background-color: #2e2f42;
+  color: #e7e9fc;
+}
+
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.logo .web {
+  color: #4d5ae5; /* WEB rengi */
+}
+
+.logo .studio {
+  color: #f4f4fd;
+}
