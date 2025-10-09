@@ -1,0 +1,92 @@
+:root {
+  --text-indent: 14px;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 10px;
+  line-height: 1.5;
+  color: #2e2f42;
+}
+.page-header a {
+  color: #2e2f42;
+  text-decoration: none;
+}
+.page-header a:hover {
+  color: #404bbf;
+}
+.page-nav {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  list-style: none;
+  line-height: 1.5;
+  text-decoration: none;
+  color: #2e2f42;
+}
+.page-mail {
+  font-weight: 400;
+  font-size: 16px;
+  font-style: normal;
+  line-height: 1.5;
+  list-style: none;
+  color: #2e2f42;
+}
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+}
+.page-header .logo .web {
+  color: #4d5ae5;
+}
+.page-header .logo .studio {
+  color: #2e2f42;
+}
+footer .logo .web {
+  color: #4d5ae5;
+}
+footer .logo .studio {
+  color: #f4f4fd;
+}
+.page-mail a {
+  color: #2e2f42;
+}
+h1 {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.5;
+  background-color: #2e2f42;
+  color: #f4f4fd;
+}
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+section.hero {
+  background-color: #2e2f42;
+}
+button {
+  background-color: #4d5ae5;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+.features {
+  list-style: none;
+}
+.ourteam {
+  background-color: #f4f4fd;
+  list-style: none;
+}
+.portfolio {
+  list-style: none;
+}
+footer {
+  background-color: #2e2f42;
+  color: #e7e9fc;
+}

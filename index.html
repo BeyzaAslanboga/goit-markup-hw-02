@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
     <title>WebStudio</title>
@@ -14,23 +14,30 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/modern-normalize@1.1.0/modern-normalize.min.css"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
-
   <body>
     <!-- Header -->
-    <header>
-      <nav class="navigation">
-        <a href="#" class="logo"><span>WEB</span>STUDIO</a>
-        <ul>
+    <header class="page-header">
+      <nav>
+        <a href="#" class="logo">
+          <span class="web">WEB</span><span class="studio">STUDIO</span>
+        </a>
+        <ul class="page-nav">
           <li><a href="#studio">Studio</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#contacts">Contacts</a></li>
         </ul>
       </nav>
       <address>
-        <a href="mailto:info@devstudio.com">info@devstudio.com</a><br />
-        <a href="tel:+110001111111">+11 (000) 111-11-11</a>
+        <ul class="page-mail">
+          <li>
+            <a href="mailto:info@devstudio.com">info@devstudio.com</a>
+          </li>
+          <li>
+            <a href="tel:+110001111111">+11 (000) 111-11-11</a>
+          </li>
+        </ul>
       </address>
     </header>
 
@@ -45,8 +52,8 @@
       </section>
 
       <!-- Features section -->
-      <section class="features">
-        <ul>
+      <section>
+        <ul class="features">
           <li>
             <h3>Strategy</h3>
             <p>
@@ -81,7 +88,7 @@
       <!-- Team section -->
       <section id="team">
         <h2>Our Team</h2>
-        <ul>
+        <ul class="ourteam">
           <li>
             <img
               src="images/img(1).png"
@@ -126,9 +133,9 @@
       </section>
       <!--Portfolio section-->
 
-      <section class="portfolio">
+      <section>
         <h2>Our Portfolio</h2>
-        <ul>
+        <ul class="portfolio">
           <li>
             <img
               src="images/jpg1.png"
